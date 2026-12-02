@@ -1,0 +1,9 @@
+/.venv/
+/test_*
+/learning_notes/
+/assets/
+/temp_asset_file_till_we_putonly_thefinal_file_Asset/
+/tmp_*
+
+__pycache__/
+*.py[cod]
