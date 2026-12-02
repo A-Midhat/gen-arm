@@ -99,8 +99,8 @@ with mjv.launch_passive(model, data) as viewer:
 		mj.mj_step(model, data, nstep=100)
 		# forward kinematics
 		mj.mj_forward(model, data)
-		print("Gripper XYZ (m): ", data.body("gripper").xpos.round(3))
-		
+		#print("Gripper XYZ (m): ", data.body("gripper").xpos.round(3))
+		print("Tool XYZ (m): ", data.site("tool_center").xpos.round(3))
 		viewer.sync()		
 		y_angle = data.joint("base_yaw").qpos[0]
 		sh_angle = data.joint("shoulder_pitch").qpos[0]
