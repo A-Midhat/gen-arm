@@ -4,6 +4,7 @@
 /assets/
 /temp_asset_file_till_we_putonly_thefinal_file_Asset/
 /tmp_*
+MUJOCO_LOG*
 
 __pycache__/
 *.py[cod]
