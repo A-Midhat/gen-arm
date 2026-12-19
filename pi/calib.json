@@ -1,0 +1,44 @@
+{
+    "base_yaw": {
+        "pin": 22,
+        "min_us": 1000,
+        "center_us": 1500,
+        "max_us": 2000,
+        "direction": 1
+    },
+    "shoulder_pitch": {
+        "pin": 23,
+        "min_us": 1000,
+        "center_us": 1500,
+        "max_us": 2000,
+        "direction": -1
+    },
+    "elbow_pitch": {
+        "pin": 24,
+        "min_us": 1000,
+        "center_us": 1500,
+        "max_us": 2000,
+        "direction": -1
+    },
+    "wrist_pitch": {
+        "pin": 25,
+        "min_us": 1000,
+        "center_us": 1500,
+        "max_us": 2000,
+        "direction": 1
+    },
+    "wrist_roll": {
+        "pin": 26,
+        "min_us": 1000,
+        "center_us": 1500,
+        "max_us": 2000,
+        "direction": 1
+    },
+    "gripper": {
+        "pin": 27,
+        "min_us": 1000,
+        "center_us": 1500,
+        "max_us": 2000,
+        "direction": 1
+    }
+}

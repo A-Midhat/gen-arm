@@ -1,0 +1,5 @@
+/.venv/
+/calibration.json
+/geometry.json
+/calibration.xz.json
+/geometry.xz.json
